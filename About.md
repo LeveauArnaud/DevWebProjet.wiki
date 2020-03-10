@@ -35,3 +35,7 @@ Nous avons décidé de faire tourner notre application sur un serveur Apache et 
 Nous utiliserons donc le framework SYMFONY, en plus d’une documentation bien fournie c’est un framework php avec l’une des plus grande communauté, utile en cas de problème. Grâce à sa grande modularité  notre application sera stable mais aussi performante, idéal pour une application professionnelle.
 
 Dans la même logique nous allons utiliser PhpMyAdmin pour administrer notre base de donnée MySql. Système relationnel open source très rapide, simple à utiliser mais il n’est pas utile si l’on veut travailler avec une grande base de données.
+
+## [ maquette ]
+
+[lien vers notre maquette réalisée avec le logiciel Axure](https://y4hgqb.axshare.com/)
