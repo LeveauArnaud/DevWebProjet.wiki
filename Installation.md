@@ -11,8 +11,10 @@ php -r "unlink('composer-setup.php');"`
 
 
 * symfony :
+ ### script d'installation
+***
 `curl -sS https://get.symfony.com/cli/installer | bash  `
 # SOURCES
 ***
-[https://getcomposer.org/doc/00-intro.md](https://getcomposer.org/doc/00-intro.md)
+[https://getcomposer.org/doc/00-intro.md](https://getcomposer.org/doc/00-intro.md)<br>
 [https://symfony.com/download](https://symfony.com/download)
