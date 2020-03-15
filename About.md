@@ -44,8 +44,63 @@ Ce dossier contient les exécutables disponibles dans le projet, que ce soit ceu
 Ce dossier a fait l'objet d'un chapitre complet de ce cours. Il contient toute la configuration de votre application, que ce soit le framework, les dépendances (Doctrine, Twig, Monolog) ou encore les routes.
 Dans la même logique nous allons utiliser PhpMyAdmin pour administrer notre base de donnée MySql. Système relationnel open source très rapide, simple à utiliser mais il n’est pas utile si l’on veut travailler avec une grande base de données.
 
+* Le dossier "public"<br>
+Par défaut, il ne contient que le contrôleur frontal de votre application, le fichier dont la responsabilité est de recevoir toutes les requêtes des utilisateurs.
+
+Seul ce dossier doit être accessible de l'extérieur.
+
+* Le dossier "src"
+C'est ici que se trouve votre application ! Contrôleurs, formulaires, écouteurs d'événements, modèles et tous vos services doivent se trouver dans ce dossier. C'est également dans ce dossier que se trouve le "moteur" de votre application, le kernel.
+
+`➜ src tree -L 1
+.
+├── Controller
+├── Entity
+├── Kernel.php
+├── Migrations
+└── Repository `
+
+* Le dossier "tests"<br>
+Dans ce dossier se trouvent les tests unitaires, d'intégration et d'interfaces.
+
+Par défaut, l'espace de nom du dossier tests est  App\Tests  et celui du dossier src est  App .
+
+* Le dossier "templates"<br>
+Ce dossier contient les gabarits qui sont utilisés dans votre projet. Par exemple, si dans un contrôleur on fait :
+
+`<?php
+
+$this->render('foo.html.twig');`<br>
+ Alors le gabarit sera localisé dans le dossier templates templates/foo.html.twig .
+
+* Le dossier "translations"<br>
+Si ce sujet n'a pas été abordé dans ce cours, Symfony fournit un composant appelé Translation capable de gérer de nombreux formats de traductions, dont les formats yaml, xliff, po, mo... Ces fichiers seront situés dans ce dossier.
+
+* Le dossier "var"<br>
+Ce dossier contient trois choses principalement :
+
+les fichiers de cache dans le dossier cache ;
+
+les fichiers de log dans le dossier log ;
+
+et parfois, si le framework est configuré pour gérer les sessions PHP dans le système de fichiers, on trouve le dossier sessions.
+
+Les fichiers de cache et de log sont créés en fonction de l'environnement exécuté :
+
+`➜ var tree -L 2
+.
+├── cache
+│ └── dev
+└── log
+ └── dev.log`
+
+* Le dossier "vendor"<br>
+Ce dossier contient votre chargeur de dépendances (ou "autoloader") et l'ensemble des dépendances de votre projet PHP installées à l'aide de Composer. Une autre façon de découvrir vos dépendances est d'utiliser la commande "composer show".
+
 ## [ maquette ]
 
 [lien vers notre maquette réalisée avec le logiciel Axure](https://y4hgqb.axshare.com/)
 
+# SOURCES
 ***
+[symfony](https://openclassrooms.com/fr/courses/5489656-construisez-un-site-web-a-l-aide-du-framework-symfony-4/)
