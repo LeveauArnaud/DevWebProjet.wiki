@@ -33,9 +33,19 @@ L’application sera composée dans les grandes lignes :
 Nous avons décidé de faire tourner notre application sur un serveur Apache et d’utiliser la technologie PHP.
 ![Symfony logo](https://www.google.com/url?sa=i&url=https%3A%2F%2Fsymfony.com%2Flogo&psig=AOvVaw05Bme0Ps7pcZeb8kGeBVpA&ust=1583856080941000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNC7y-rhjegCFQAAAAAdAAAAABAD)
 Nous utiliserons donc le framework SYMFONY, en plus d’une documentation bien fournie c’est un framework php avec l’une des plus grande communauté, utile en cas de problème. Grâce à sa grande modularité  notre application sera stable mais aussi performante, idéal pour une application professionnelle.
+### Structure du framework Symfony
+***
 
+Le Framework est composé de 9 gros dossiers et 4 fichiers, dont le rôle est le suivant : 
+* Le dossier "bin"<br>
+Ce dossier contient les exécutables disponibles dans le projet, que ce soit ceux fournis avec le framework (la console Symfony) ou ceux des dépendances (phpunit, simple-phpunit, php-cs-fixer, phpstan).
+
+* Le dossier "config"<br>
+Ce dossier a fait l'objet d'un chapitre complet de ce cours. Il contient toute la configuration de votre application, que ce soit le framework, les dépendances (Doctrine, Twig, Monolog) ou encore les routes.
 Dans la même logique nous allons utiliser PhpMyAdmin pour administrer notre base de donnée MySql. Système relationnel open source très rapide, simple à utiliser mais il n’est pas utile si l’on veut travailler avec une grande base de données.
 
 ## [ maquette ]
 
 [lien vers notre maquette réalisée avec le logiciel Axure](https://y4hgqb.axshare.com/)
+
+***
