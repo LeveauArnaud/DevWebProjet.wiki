@@ -97,6 +97,13 @@ Les fichiers de cache et de log sont créés en fonction de l'environnement exé
 * Le dossier "vendor"<br>
 Ce dossier contient votre chargeur de dépendances (ou "autoloader") et l'ensemble des dépendances de votre projet PHP installées à l'aide de Composer. Une autre façon de découvrir vos dépendances est d'utiliser la commande "composer show".
 
+# Backend
+Nous allons utiliser twig fourni par symfony mais aussi bootstrap pour l'importation de leur configuration css.
+* Twig : 
+Twig est un moteur de templates pour le langage de programmation PHP, utilisé par défaut par le framework Symfony.
+* Bootstrap : 
+
+
 ## [ maquette ]
 
 [lien vers notre maquette réalisée avec le logiciel Axure](https://y4hgqb.axshare.com/)
