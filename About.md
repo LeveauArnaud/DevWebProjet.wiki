@@ -52,12 +52,12 @@ Seul ce dossier doit être accessible de l'extérieur.
 * Le dossier "src"
 C'est ici que se trouve votre application ! Contrôleurs, formulaires, écouteurs d'événements, modèles et tous vos services doivent se trouver dans ce dossier. C'est également dans ce dossier que se trouve le "moteur" de votre application, le kernel.
 
-.
-├── Controller
+.<br>
+├── Controller<br>
 ├── Entity<br>
-├── Kernel.php
-├── Migrations
-└── Repository
+├── Kernel.php<br>
+├── Migrations<br>
+└── Repository<br>
 
 * Le dossier "tests"<br>
 Dans ce dossier se trouvent les tests unitaires, d'intégration et d'interfaces.
@@ -86,11 +86,11 @@ et parfois, si le framework est configuré pour gérer les sessions PHP dans le 
 
 Les fichiers de cache et de log sont créés en fonction de l'environnement exécuté :
 
-.
-├── cache
-│ └── dev
-└── log
- └── dev.log
+.<br>
+├── cache<br>
+│ └── dev<br>
+└── log<br>
+ └── dev.log<br>
 
 * Le dossier "vendor"<br>
 Ce dossier contient votre chargeur de dépendances (ou "autoloader") et l'ensemble des dépendances de votre projet PHP installées à l'aide de Composer. Une autre façon de découvrir vos dépendances est d'utiliser la commande "composer show".
