@@ -101,7 +101,7 @@ Ce dossier contient votre chargeur de dépendances (ou "autoloader") et l'ensemb
 Nous allons utiliser twig fourni par symfony mais aussi bootstrap pour l'importation de leur configuration css.
 * Twig : 
 Twig est un moteur de templates pour le langage de programmation PHP, utilisé par défaut par le framework Symfony.
-L'intérêt c'est de séparer le code PHP du code HTML/Text. Pour avoir un site qui présente bien on a besoin de code dynamique, pour faciliter ceci TWIG nous donne PHP adapté.
+L'intérêt c'est de séparer le code PHP du code HTML/Text. Pour avoir un site qui présente bien on a besoin de code dynamique, pour faciliter ceci TWIG nous donne PHP adapté. La syntaxe est beaucoup plus claire. Au point de rapidité, après la premiere execution il y a du code PHP qui est mit en cache, donc à la deuxième execution la page saura aussi rapide comme du PHP simple.
 
 * Bootstrap : 
 
