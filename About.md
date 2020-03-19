@@ -33,6 +33,8 @@ L’application sera composée dans les grandes lignes :
 Nous avons décidé de faire tourner notre application sur un serveur Apache et d’utiliser la technologie PHP.
 ![Symfony logo](https://www.google.com/url?sa=i&url=https%3A%2F%2Fsymfony.com%2Flogo&psig=AOvVaw05Bme0Ps7pcZeb8kGeBVpA&ust=1583856080941000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNC7y-rhjegCFQAAAAAdAAAAABAD)
 Nous utiliserons donc le framework SYMFONY, en plus d’une documentation bien fournie c’est un framework php avec l’une des plus grande communauté, utile en cas de problème. Grâce à sa grande modularité  notre application sera stable mais aussi performante, idéal pour une application professionnelle.
+Dans la même logique nous allons utiliser PhpMyAdmin pour administrer notre base de donnée MySql. Système relationnel open source très rapide, simple à utiliser mais il n’est pas utile si l’on veut travailler avec une grande base de données.
+
 ### Structure du framework Symfony
 ***
 
@@ -41,16 +43,13 @@ Le Framework est composé de 9 gros dossiers et 4 fichiers, dont le rôle est le
 Ce dossier contient les exécutables disponibles dans le projet, que ce soit ceux fournis avec le framework (la console Symfony) ou ceux des dépendances (phpunit, simple-phpunit, php-cs-fixer, phpstan).
 
 * Le dossier "config"<br>
-Ce dossier a fait l'objet d'un chapitre complet de ce cours. Il contient toute la configuration de votre application, que ce soit le framework, les dépendances (Doctrine, Twig, Monolog) ou encore les routes.
-Dans la même logique nous allons utiliser PhpMyAdmin pour administrer notre base de donnée MySql. Système relationnel open source très rapide, simple à utiliser mais il n’est pas utile si l’on veut travailler avec une grande base de données.
+Il contient toute la configuration de notre application, que ce soit le framework, les dépendances (Doctrine, Twig, Monolog) ou encore les routes.
 
 * Le dossier "public"<br>
-Par défaut, il ne contient que le contrôleur frontal de votre application, le fichier dont la responsabilité est de recevoir toutes les requêtes des utilisateurs.
-
 Seul ce dossier doit être accessible de l'extérieur.
 
 * Le dossier "src"
-C'est ici que se trouve votre application ! Contrôleurs, formulaires, écouteurs d'événements, modèles et tous vos services doivent se trouver dans ce dossier. C'est également dans ce dossier que se trouve le "moteur" de votre application, le kernel.
+C'est ici que se trouve notre application ! Contrôleurs, formulaires, écouteurs d'événements, modèles et tous vos services doivent se trouver dans ce dossier. C'est également dans ce dossier que se trouve le "moteur" de notre application, le kernel.
 
 .<br>
 ├── Controller<br>
@@ -73,7 +72,7 @@ $this->render('foo.html.twig');`<br>
  Alors le gabarit sera localisé dans le dossier templates templates/foo.html.twig .
 
 * Le dossier "translations"<br>
-Si ce sujet n'a pas été abordé dans ce cours, Symfony fournit un composant appelé Translation capable de gérer de nombreux formats de traductions, dont les formats yaml, xliff, po, mo... Ces fichiers seront situés dans ce dossier.
+Symfony fournit un composant appelé Translation capable de gérer de nombreux formats de traductions, dont les formats yaml, xliff, po, mo... Ces fichiers seront situés dans ce dossier.
 
 * Le dossier "var"<br>
 Ce dossier contient trois choses principalement :
