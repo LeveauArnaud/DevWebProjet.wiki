@@ -101,7 +101,7 @@ Nous allons utiliser twig fourni par symfony mais aussi bootstrap pour l'importa
 Twig est un moteur de templates pour le langage de programmation PHP, utilisé par défaut par le framework Symfony.
 L'intérêt c'est de séparer le code PHP du code HTML/Text. Pour avoir un site qui présente bien on a besoin de code dynamique, pour faciliter ceci TWIG nous donne PHP adapté. La syntaxe est beaucoup plus claire. Au point de rapidité, après la premiere execution il y a du code PHP qui est mit en cache, donc à la deuxième execution la page saura aussi rapide comme du PHP simple.
 
-* Bootstrap : 
+* Bootstrap : C'est un framework avec un ensemble qui contient des codes HTML et CSS et d'autres éléments interactifs.
 
 
 ## [ maquette ]
