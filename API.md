@@ -1,6 +1,6 @@
 # Get : <br>
 * récupérer info d'un client :
- '/client?id=""&nom=""&prenom=""$naissance="",.... ajouter les critères de recherches'
+ `/client?id=""&nom=""&prenom=""$naissance="",.... ajouter les critères de recherches`
 * récupérer commande :
 * récupérer stock :
 
@@ -13,6 +13,6 @@
 * update commande :
 * update stock :
 # delete :<br>
-* delete client :'/client/delete/id=""'
+* delete client :`/client/delete/id=""`
 * delete commande :
 * delete stock :
