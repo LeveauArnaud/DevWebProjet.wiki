@@ -3,8 +3,9 @@ récupérer info d'un client :
  -/client?id=""&nom=""&prenom=""$naissance="",.... ajouter les critères de recherches
 récupérer commande :
 récupérer stock :
-*create :
 
-*update :
+*create :<br>
 
-*delete :
+*update :<br>
+
+*delete :<br>
