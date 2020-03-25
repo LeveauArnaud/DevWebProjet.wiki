@@ -21,3 +21,6 @@
 * delete commande :
  `/commande/delete/id=""`
 * delete stock :
+
+***
+# Liens vers L'API : [Postman](https://projet-dev-web.postman.co/collections/10846489-da186da5-55dc-426f-a559-d61469efb8ab?version=latest&workspace=c08943fc-065a-44f0-8fcf-63ce409a3991)
