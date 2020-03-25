@@ -7,12 +7,12 @@
 `/stock?marque=""`
 
 # create :<br>
-* créer client : `/create?id=""&nom=""&prenom=""$naissance="",.... paramètres`
-* créer commande : `/create?id=""&nom=""&prenom=""paramètres`
-* créer stock :
+* créer client : `/createClient?id=""&nom=""&prenom=""$naissance="",.... paramètres`
+* créer commande : `/createCommande?id=""&nom=""&prenom=""paramètres`
+* créer stock : `/createStock?produits=""&marque=""&model=""&couleur=""&taille=""&quantité=""`
 # update :<br>
 * update client : 
-`/client?id=""&nom=""&prenom=""$naissance="",.... ajouter les critères de recherches`
+`/updateClient?id=""&nom=""&prenom=""$naissance="",.... ajouter les critères de recherches`
 * update commande :
 * update stock :
 # delete :<br>
