@@ -109,6 +109,8 @@ La syntaxe est beaucoup plus claire. Au point de rapidité, après la premiere e
 
 [lien vers notre maquette réalisée avec le logiciel Axure](https://y4hgqb.axshare.com/)
 
+[rello](https://trello.com/b/O63SzZ3C/projet-de-d%C3%A9veloppement-web)
+
 # SOURCES
 ***
 [symfony](https://openclassrooms.com/fr/courses/5489656-construisez-un-site-web-a-l-aide-du-framework-symfony-4/)<br>
