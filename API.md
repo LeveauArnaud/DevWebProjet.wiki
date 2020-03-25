@@ -5,8 +5,8 @@
 * récupérer stock :
 
 # create :<br>
-* créer client :
-* créer commande :
+* créer client : `/create?id=""&nom=""&prenom=""$naissance="",.... paramètres`
+* créer commande : `/create?id=""&nom=""&prenom=""paramètres`
 * créer stock :
 # update :<br>
 * update client :
