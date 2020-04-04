@@ -117,3 +117,4 @@ La syntaxe est beaucoup plus claire. Au point de rapidité, après la premiere e
 [symfony](https://openclassrooms.com/fr/courses/5489656-construisez-un-site-web-a-l-aide-du-framework-symfony-4/)<br>
 [Twig](https://twig.symfony.com/)
 [API](https://symfony.com/doc/current/doctrine.html)
+[DOC API](https://symfony.com/doc/master/bundles/NelmioApiDocBundle/index.html)
