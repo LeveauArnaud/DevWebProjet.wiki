@@ -118,3 +118,4 @@ La syntaxe est beaucoup plus claire. Au point de rapidité, après la premiere e
 [Twig](https://twig.symfony.com/)
 [API](https://symfony.com/doc/current/doctrine.html)
 [DOC API](https://symfony.com/doc/master/bundles/NelmioApiDocBundle/index.html)
+https://symfonycasts.com/screencast/doctrine-relations/comment-entity
