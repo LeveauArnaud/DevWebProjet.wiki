@@ -107,7 +107,7 @@ La syntaxe est beaucoup plus claire. Au point de rapidité, après la premiere e
 
 ## [ maquette ]
 
-[lien vers notre maquette réalisée avec le logiciel Axure](https://y4hgqb.axshare.com/)
+[lien vers notre maquette réalisée avec le logiciel Axure](https://vmwi7p.axshare.com/)
 
 ## [ trello ]
 [lien vers trello](https://trello.com/b/O63SzZ3C/projet-de-d%C3%A9veloppement-web)
