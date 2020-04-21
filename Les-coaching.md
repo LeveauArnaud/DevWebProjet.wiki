@@ -24,7 +24,11 @@ Présentation des différents avantages et inconvéniants des technologies chois
 ***
 
 # 4ème coachings : 
-présentation d'une ébauche du programme et explication sur le fonctionnement globale mais questions du professeurs 1 si monture oas en stock qu'est ce que le site fait ? 2 si on veut changer de monture et ou seulement de verre est ce possible ? 3 Présetation de l'API 4 Les fichiers sur le serveur ??
+présentation d'une ébauche du programme et explication sur le fonctionnement globale mais questions du professeurs 
+1 si monture oas en stock qu'est ce que le site fait ? 
+2 si on veut changer de monture et ou seulement de verre est ce possible ? 
+3 Présetation de l'API 
+4 Les fichiers sur le serveur ??
 
 
 ***
