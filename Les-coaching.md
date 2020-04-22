@@ -44,5 +44,6 @@ J'ai réalisé une api complète et sécurisé pour l'application.
 - création d'un accès sécurisé à l'api via l'utilsation de token JWT( JSON WEB TOKEN) et donc d'un couple de clé privé/publique. Pour accèder à l'api il faut posséder un token sinon l'accès sera refusé.
 ### Prsentation du Frontend (Arnaud ): 
 - utilisation de Encore , React ainsi que de Babel ( utilitaire permettant de compilé les fichiers JS de dernière génération vers des JS compatibles avec les moteurs de recherche).
+- Page + route liste des clients, infos d'un client, stock.
 
 - Developpement FrontEnd (Leon, Gregoire ) : 
