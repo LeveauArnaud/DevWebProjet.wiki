@@ -33,7 +33,7 @@ présentation d'une ébauche du programme et explication sur le fonctionnement g
 
 ***
 
-# Coaching du 21/04
+# Coaching du 22/04
 
 ### Prsentation du Backend (Arnaud ): 
 Réalisation d'une api complète et sécurisé pour l'application:
@@ -47,3 +47,29 @@ Réalisation d'une api complète et sécurisé pour l'application:
 - Page + route liste des clients, infos d'un client, liste des montures en stock.
 
 - Developpement FrontEnd (Leon, Gregoire ) : 
+Pas présent lors du coaching
+***
+
+# Coaching du 29/04
+### Présentation avancement du frontEnd :
+- Fonction ajout/modification d'un client via un formulaire responsive en fonction du mode(ajout/modification) avec validation des données en backEnd et redirection après envoie du formulaire.
+- Affichage de notification via le bundle Toastify
+- utilisation d'un écran de chargement en attendant la réponse de la requête Async via le bundle react-content-loader.
+- Barre de recherche pour les clients et le stock. Il s'agit d'un filtre js sur notre tableau de données récupérées.
+- Put vs Patch :
+* Put : PUT est une méthode de modification de ressource où le client envoie des données qui mettent à jour la ressource entière. Il est utilisé pour définir complètement les informations d'une entité. PUT est similaire à POST dans la mesure où il peut créer des ressources, mais il le fait lorsqu'il existe un URI défini. PUT écrase l'entité entière si elle existe déjà et crée une nouvelle ressource si elle n'existe pas.
+
+Par exemple, lorsque vous souhaitez modifier le prénom d'une personne dans une base de données, vous devez envoyer la ressource entière lorsque vous effectuez une demande PUT.
+* Patch :Contrairement à PUT, PATCH applique une mise à jour partielle à la ressource.
+
+Cela signifie que vous devez uniquement envoyer les données que vous souhaitez mettre à jour, et cela n'affectera ni ne changera rien d'autre. Donc, si vous souhaitez mettre à jour le prénom sur une base de données, vous ne devrez envoyer que le premier paramètre; le prénom.
+
+### Problème actuel :
+- Sélectionner une Commande monture/verres en fonction de la date via un select
+- Modifier/créer une correction, commande verres, commande monture
+
+***
+
+# Coaching du 6/04
+### Présentation sécurité de l'application
+### Présentation userStory
