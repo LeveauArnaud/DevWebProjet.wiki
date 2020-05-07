@@ -83,7 +83,6 @@ Structure d'un jeton JWT :
    - Signature : La signature est utilisée pour vérifier que le message n'a pas été modifié en cours de route et, dans le cas de jetons signés avec une clé privée, il peut également vérifier que l'expéditeur du JWT est bien celui qu'il dit être.
 
 Sans le jeton on l'utilisateur n'a accès ni à l'api, ni aux route privée de l'application.
-   - utilisation de groupe pour ne permette de ne récupérer que l'id et le nom de l'user( pas le mot de passe).
 - Utilisation des ACL ( access control list ) pour sécuriser certaines routes.
 - Protection CSRF via le bundle security-csrf(utilsation de jeton  )
 ### Présentation userStory
