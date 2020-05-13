@@ -85,4 +85,7 @@ Structure d'un jeton JWT :
 Sans le jeton on l'utilisateur n'a accès ni à l'api, ni aux route privée de l'application.
 - Utilisation des ACL ( access control list ) pour sécuriser certaines routes.
 - Protection CSRF via le bundle security-csrf(utilsation de jeton  )
+
+# Coaching du 13/05
 ### Présentation userStory
+[liens vers le document](https://ephec-my.sharepoint.com/:x:/g/personal/he201562_students_ephec_be/EWb5O9vhYHVKigVgH1qUJ8ABZ7ewIO5ncnAxAo0mIXILow?e=7XwDKM)
