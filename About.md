@@ -32,8 +32,13 @@ L’application sera composée dans les grandes lignes :
 
 Nous avons décidé de faire tourner notre application sur un serveur Apache et d’utiliser la technologie PHP.
 ![Symfony logo](https://www.google.com/url?sa=i&url=https%3A%2F%2Fsymfony.com%2Flogo&psig=AOvVaw05Bme0Ps7pcZeb8kGeBVpA&ust=1583856080941000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNC7y-rhjegCFQAAAAAdAAAAABAD)
+
 Nous utiliserons donc le framework SYMFONY, en plus d’une documentation bien fournie c’est un framework php avec l’une des plus grande communauté, utile en cas de problème. Grâce à sa grande modularité  notre application sera stable mais aussi performante, idéal pour une application professionnelle.
-Dans la même logique nous allons utiliser PhpMyAdmin pour administrer notre base de donnée MySql. Système relationnel open source très rapide, simple à utiliser mais il n’est pas utile si l’on veut travailler avec une grande base de données.
+
+Dans la même logique nous allons utiliser PhpMyAdmin pour administrer notre base de donnée MySql. 
+
+Système relationnel open source très rapide, simple à utiliser mais il n’est pas utile si l’on veut travailler avec une grande base de données.
+
 ### Structure du framework Symfony
 ***
 
@@ -96,12 +101,11 @@ Les fichiers de cache et de log sont créés en fonction de l'environnement exé
 Ce dossier contient notre chargeur de dépendances (ou "autoloader") et l'ensemble des dépendances de notre projet PHP installées à l'aide de Composer.
 
 # FrontEnd
-Nous allons utiliser twig fourni par symfony mais aussi bootstrap pour l'importation de leur configuration css.
-* Twig : 
-Twig est un moteur de templates pour le langage de programmation PHP, utilisé par défaut par le framework Symfony.<br>
-L'intérêt c'est de séparer le code PHP du code HTML/Text. Pour avoir un site qui présente bien on a besoin de code dynamique, pour faciliter ceci, TWIG nous donne PHP adapté.<br> 
-La syntaxe est beaucoup plus claire. Au point de rapidité, après la premiere execution il y a du code PHP qui est mit en cache, donc à la deuxième execution la page saura aussi rapide comme du PHP simple.
 
+utilisation de Webpack Encore, Bootstrap, React ainsi que de Babel. ( utilitaire permettant de compilé les fichiers JS de dernière génération vers des JS compatibles avec les moteurs de recherche).
+* Webpack Encore : Bundle de symfony permettant de compiler tous les fichiers js et css de notre application en un fichier respectif.
+* React : Bibliothèque JavaScript permettant de faciliter la création des composants/page. On peut y créer nos propres composants de plus react utilise le principe d'état donc à chaque changement d'état il recharge le composant et/ou page.
+* Babel : pour écrire du js avec le dernier standard ECMAScript. 
 * Bootstrap : C'est un framework avec un ensemble de codes HTML et CSS et d'autres éléments interactifs.
 
 
