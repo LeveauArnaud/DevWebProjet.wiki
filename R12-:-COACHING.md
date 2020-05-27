@@ -70,7 +70,7 @@ Cela signifie que vous devez uniquement envoyer les données que vous souhaitez 
 
 ***
 
-# Coaching du 6/04
+# Coaching du 6/05
 ### Présentation sécurité de l'application: 
 * utilisation du bundle security de symfony:
 - mot de passe utilisateur cripté
