@@ -2,8 +2,7 @@
  
 * utilisation du bundle security de symfony:
 - mot de passe utilisateur cripté
-- Utilisation d'un système d'authentification( firewalls ):
-* Dans l'ordre registration, login,api et main.(⚠️ à l'ordre )
+- Utilisation d'un système d'authentification( firewalls )
 * Authentification des utilisateurs via une paire de clés privée/publique JSON Web Token :
 Structure d'un jeton JWT :
    - Entête : L'en-tête se compose généralement de deux parties: le type du jeton, qui est JWT, et l'algorithme de signature utilisé, tel que HMAC SHA256 ou RSA.
