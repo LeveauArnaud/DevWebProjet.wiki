@@ -1,13 +1,13 @@
 ## manuel d'installation
 
-# Base de données
+### Base de données
 + Installer MySQL
 
-# Backend
+### Backend
 + Installer PHP
 
-# FrontEnd
+### FrontEnd
 + Installer node.js
 
-# Script Installation
+### Script Installation
 + `encore production --progress`
