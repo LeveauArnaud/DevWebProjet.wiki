@@ -2,7 +2,7 @@
 Le client est un Opticien qui possède plusieurs points de ventes dans le Hainaut.
 
 ## Besoin du client
-Notre client désire une application web permettant la gestion des clients.
+Notre client désire une application web permettant la gestion des clients, corrections,commandes de verres et de lunettes de ceux-ci.
 
 ## Fonctions de l’application
 
