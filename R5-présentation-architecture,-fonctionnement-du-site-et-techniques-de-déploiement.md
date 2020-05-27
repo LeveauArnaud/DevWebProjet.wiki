@@ -1,4 +1,4 @@
-### Architecture de l'application
+## Architecture de l'application
 ***
 * Le dossier "bin"<br>
 Ce dossier contient les exécutables disponibles dans le projet, que ce soit ceux fournis avec le framework (la console Symfony) ou ceux des dépendances (phpunit, simple-phpunit, php-cs-fixer, phpstan).
