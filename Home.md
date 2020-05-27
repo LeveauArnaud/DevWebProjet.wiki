@@ -25,7 +25,7 @@ L’application sera composée dans les grandes lignes :
 -	Remplir les documents INAMI automatiquement.
 
 ## [ technologie ]
-# R4,R6 : Backend
+# R4 : Backend
 
 Nous avons décidé de faire tourner notre application sur un serveur Apache et d’utiliser la technologie PHP.
 ![Symfony logo](https://www.google.com/url?sa=i&url=https%3A%2F%2Fsymfony.com%2Flogo&psig=AOvVaw05Bme0Ps7pcZeb8kGeBVpA&ust=1583856080941000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNC7y-rhjegCFQAAAAAdAAAAABAD)
@@ -109,16 +109,37 @@ utilisation de Webpack Encore, Bootstrap, React ainsi que de Babel. ( utilitaire
 
 [lien vers notre maquette réalisée avec le logiciel Axure](https://vmwi7p.axshare.com/)
 
-## [ R2 : Users Stories et gestions des tâches ]
+## [ R2,R11 : Users Stories et gestions des tâches ]
 [lien vers le fichier excel](https://ephec-my.sharepoint.com/personal/he201562_students_ephec_be/_layouts/15/Doc.aspx?sourcedoc=%7Bdb3bf966-60e1-4a75-8a05-601f5a9427c0%7D&action=default&slrid=cb86569f-50bd-1000-2499-a0a1713ec2eb&originalPath=aHR0cHM6Ly9lcGhlYy1teS5zaGFyZXBvaW50LmNvbS86eDovZy9wZXJzb25hbC9oZTIwMTU2Ml9zdHVkZW50c19lcGhlY19iZS9FV2I1Tzl2aFlIVktpZ1ZnSDFxVUo4QUJaN2V3SU81bmNuQXhBbzBtSVhJTG93P3J0aW1lPVhpMm5GejhDMkVn&cid=2a337f4c-4b1f-4fb8-bba2-ae743516df67)
 
-## [ Gestion du temps ]
+## [ R11 : Gestion du temps ]
 
 [lien vers le résumé clockify ](https://ephec-my.sharepoint.com/:b:/g/personal/he201562_students_ephec_be/ETMUg2WZ5npDtaC-1PmFwJcB3N-xInRN3e7j_xPF1709vA?e=U2D4tn)
 
-## [ diagramme des classes ]
+## [ R6 : Diagramme des classes ]
 
-![diagramme des classes](https://ephec-my.sharepoint.com/:i:/g/personal/he201562_students_ephec_be/EalonAXKN39NqksO8tFWXvgBR_gryP-P6vYZ3NZqww3wwA?e=kq3c9S)
+[lien vers le diagramme](https://ephec-my.sharepoint.com/:i:/g/personal/he201562_students_ephec_be/EalonAXKN39NqksO8tFWXvgBR_gryP-P6vYZ3NZqww3wwA?e=kq3c9S)
+
+## [ R8 : Diagramme DB ]
+
+[lien vers le diagramme](https://ephec-my.sharepoint.com/:b:/g/personal/he201562_students_ephec_be/EXauTTPlM5FHvxz3vNPpX1UBImOXexhFlHFyPBZfgLr-5A?e=lFSahZ)
+
+## [ R9 : Document API REST ]
+
+[lien vers la documentation de l'api](https://dev-web-projet-optical-app.herokuapp.com/api)
+
+## [ R13 : Tests unitaire ]
+
+Etant seul je n'ai malheureusement pas eu le temps de réaliser de tests unitaires.
+
+## [ R18,R19 : Fonctionnement du groupe ]
+
+Nous avons commencé le projet avec les besoins d'un client avocat malheureusement ce projet ne répondait aux aspects demandés, nous avons donc recherché un nouveau client. Après plusieurs recherches, nous avons trouvé notre client opticiens.
+
+Pour la gestion du temps et des taches, nous avons utilisés clockify ainsi qu'un tableau excel.
+Chaque membre devait travailler dans sa branche gitHub avec des commits réguliers et des merges dans la branche Master lorsqu'une TT était fonctionnelle. 
+Malheureusement je me suis retrouvé seul pour la suite du projet.
+
 
 # R16 : SOURCES
 ***
