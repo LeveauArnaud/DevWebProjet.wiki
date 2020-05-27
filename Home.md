@@ -1,7 +1,7 @@
 
 ### **PROJET Dév. informatique avancé : web**
 ***
-## [ présentation ]
+## [R1 : présentation ]
 ## GROUPE 8
 * Arnaud Leveau
 * Grégoire Antoine
@@ -10,35 +10,29 @@
 Le client est un Opticien qui possède plusieurs points de ventes dans le Hainaut.
 
 ## Besoin du client
-Notre désire une application web permettant la gestion des clients, ventes ainsi que du stock.
+Notre client désire une application web permettant la gestion des clients.
 
 ## Fonctions de l’application
 
-Pour utiliser l’application chaque employé devra s’identifier avant de pouvoir utiliser l’application. Une fois connecté il aura un accès total : recherche de client, affichage dynamique de ses données/ ventes, modification des données, ajout nouveau client, nouvelle commande, etc.
+Pour utiliser l’application chaque employé devra s’identifier avant de pouvoir utiliser l’application. Une fois connecté il aura un accès total : recherche de client, affichage dynamique de ses données/ commandes, modification des données, ajout nouveau client, nouvelle commande, etc.
 
 L’application sera composée dans les grandes lignes :
 -	Une interface utilisateur pour chaque employé.
 -	L’ajout d’un nouveau client via un formulaire ou via sa carte d’identité.
 -	L’ajout de la correction du client ainsi que le nom du prescripteur + date de la réalisation de celle-ci. 
--	L’ajout de commande avec un suivit de l’état de celle-ci ( verres/lunettes commandées, terminées ). 
--	Lorsque la commande passe à l’état « terminé » le client reçoit un mail.
--	Envoyer un mail avec bon de promo pour anniversaire client.
+-	L’ajout de commande avec un suivit de l’état de celle-ci ( verres/lunettes commandées, terminées ).
 -	Une gestion du stock de lunettes en magasin.
 -	Remplir les documents INAMI automatiquement.
--	SI possible lier palpeur(scanner forme lunettes) avec le programme.
--	Récupérer données optométrie pour les lier à la fiche client.
 
 ## [ technologie ]
-# Backend
+# R4,R6 : Backend
 
 Nous avons décidé de faire tourner notre application sur un serveur Apache et d’utiliser la technologie PHP.
 ![Symfony logo](https://www.google.com/url?sa=i&url=https%3A%2F%2Fsymfony.com%2Flogo&psig=AOvVaw05Bme0Ps7pcZeb8kGeBVpA&ust=1583856080941000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNC7y-rhjegCFQAAAAAdAAAAABAD)
 
-Nous utiliserons donc le framework SYMFONY, en plus d’une documentation bien fournie c’est un framework php avec l’une des plus grande communauté, utile en cas de problème. Grâce à sa grande modularité  notre application sera stable mais aussi performante, idéal pour une application professionnelle.
+Nous utiliserons donc le framework SYMFONY, en plus d’une documentation bien fournie c’est un framework php avec l’une des plus grande communauté, utile en cas de problème. Grâce à sa grande modularité notre application sera stable mais aussi performante, idéal pour une application professionnelle.
 
-Dans la même logique nous allons utiliser PhpMyAdmin pour administrer notre base de donnée MySql. 
-
-Système relationnel open source très rapide, simple à utiliser mais il n’est pas utile si l’on veut travailler avec une grande base de données.
+Dans la même logique nous allons utiliser comme SGBDR MYSQL très rapide, simple d'utilisation et qui fait partie des logiciels de gestion de base de données les plus utilisés au monde tel que Microsoft SQL Server ou PostgreSQL. 
 
 ### Structure du framework Symfony
 ***
@@ -101,7 +95,7 @@ Les fichiers de cache et de log sont créés en fonction de l'environnement exé
 * Le dossier "vendor"<br>
 Ce dossier contient notre chargeur de dépendances (ou "autoloader") et l'ensemble des dépendances de notre projet PHP installées à l'aide de Composer.
 
-# FrontEnd
+# R3 : FrontEnd
 
 utilisation de Webpack Encore, Bootstrap, React ainsi que de Babel. ( utilitaire permettant de compilé les fichiers JS de dernière génération vers des JS compatibles avec les moteurs de recherche).
 * Webpack Encore : Bundle de symfony permettant de compiler tous les fichiers js et css de notre application en un fichier respectif.
@@ -109,15 +103,24 @@ utilisation de Webpack Encore, Bootstrap, React ainsi que de Babel. ( utilitaire
 * Babel : pour écrire du js avec le dernier standard ECMAScript. 
 * Bootstrap : C'est un framework avec un ensemble de codes HTML et CSS et d'autres éléments interactifs.
 
+* Nos composants React se trouvent dans le dossier "assets"<br>
 
 ## [ maquette ]
 
 [lien vers notre maquette réalisée avec le logiciel Axure](https://vmwi7p.axshare.com/)
 
-## [ trello ]
-[lien vers trello](https://trello.com/b/O63SzZ3C/projet-de-d%C3%A9veloppement-web)
+## [ R2 : Users Stories et gestions des tâches ]
+[lien vers le fichier excel](https://ephec-my.sharepoint.com/personal/he201562_students_ephec_be/_layouts/15/Doc.aspx?sourcedoc=%7Bdb3bf966-60e1-4a75-8a05-601f5a9427c0%7D&action=default&slrid=cb86569f-50bd-1000-2499-a0a1713ec2eb&originalPath=aHR0cHM6Ly9lcGhlYy1teS5zaGFyZXBvaW50LmNvbS86eDovZy9wZXJzb25hbC9oZTIwMTU2Ml9zdHVkZW50c19lcGhlY19iZS9FV2I1Tzl2aFlIVktpZ1ZnSDFxVUo4QUJaN2V3SU81bmNuQXhBbzBtSVhJTG93P3J0aW1lPVhpMm5GejhDMkVn&cid=2a337f4c-4b1f-4fb8-bba2-ae743516df67)
 
-# SOURCES
+## [ Gestion du temps ]
+
+[lien vers le résumé clockify ](https://ephec-my.sharepoint.com/:b:/g/personal/he201562_students_ephec_be/ETMUg2WZ5npDtaC-1PmFwJcB3N-xInRN3e7j_xPF1709vA?e=U2D4tn)
+
+## [ diagramme des classes ]
+
+![diagramme des classes](https://ephec-my.sharepoint.com/:i:/g/personal/he201562_students_ephec_be/EalonAXKN39NqksO8tFWXvgBR_gryP-P6vYZ3NZqww3wwA?e=kq3c9S)
+
+# R16 : SOURCES
 ***
 [symfony](https://openclassrooms.com/fr/courses/5489656-construisez-un-site-web-a-l-aide-du-framework-symfony-4/)<br>
 [Twig](https://twig.symfony.com/)
