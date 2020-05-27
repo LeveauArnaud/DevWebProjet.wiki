@@ -7,7 +7,7 @@ Malheureusement je me suis retrouvé seul pour la suite du projet.
 
 ## Conclusion personnelle
 
-* Arnaud
+#Arnaud
 Je suis assez satisfait du résultat actuel du projet lorsque je regarde mon expérience mais aussi déçu de ne pas avoir fini certaines fonctionnalités.Néanmoins ce projet m'a permis d'acquérir une bonne expérience dans le développement d'une application Web.
 
 J'ai du faire face à pas mal de difficultés:
