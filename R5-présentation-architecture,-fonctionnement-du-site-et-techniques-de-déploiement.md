@@ -30,12 +30,7 @@ Dans ce dossier se trouvent les tests unitaires, d'intégration et d'interfaces.
 Par défaut, l'espace de nom du dossier tests est  App\Tests  et celui du dossier src est  App .
 
 * Le dossier "templates"<br>
-Ce dossier contient les gabarits qui sont utilisés dans notre projet. Par exemple, si dans un contrôleur on fait :
-
-`<?php
-
-$this->render('foo.html.twig');`<br>
- Alors le gabarit sera localisé dans le dossier templates templates/foo.html.twig .
+Ce dossier contient les gabarits html qui sont utilisés dans notre projet. 
 
 * Le dossier "translations"<br>
 Symfony fournit un composant appelé Translation capable de gérer de nombreux formats de traductions, dont les formats yaml, xliff, po, mo... Ces fichiers seront situés dans ce dossier.
