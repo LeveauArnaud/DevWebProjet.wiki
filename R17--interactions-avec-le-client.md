@@ -1,0 +1,2 @@
+Le client étant un parent proche du membre "Arnaud", dès lors il fut très facile de communiquer avec lui.
+Dès qu'il y a avait besoin d'informations complémentaires ou de montrer l'avancement du projet, une petite discussion était alors réalisée.
