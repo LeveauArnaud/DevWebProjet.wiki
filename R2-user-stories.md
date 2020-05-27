@@ -1,3 +1,3 @@
-## [ Users Stories ]
+## Users Stories
 
 [lien vers le fichier excel](https://ephec-my.sharepoint.com/personal/he201562_students_ephec_be/_layouts/15/Doc.aspx?sourcedoc=%7Bdb3bf966-60e1-4a75-8a05-601f5a9427c0%7D&action=default&slrid=cb86569f-50bd-1000-2499-a0a1713ec2eb&originalPath=aHR0cHM6Ly9lcGhlYy1teS5zaGFyZXBvaW50LmNvbS86eDovZy9wZXJzb25hbC9oZTIwMTU2Ml9zdHVkZW50c19lcGhlY19iZS9FV2I1Tzl2aFlIVktpZ1ZnSDFxVUo4QUJaN2V3SU81bmNuQXhBbzBtSVhJTG93P3J0aW1lPVhpMm5GejhDMkVn&cid=2a337f4c-4b1f-4fb8-bba2-ae743516df67)
