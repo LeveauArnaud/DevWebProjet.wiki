@@ -4,7 +4,8 @@
 [Twig](https://twig.symfony.com/)<br>
 [API](https://symfony.com/doc/current/doctrine.html)<br>
 [DOC API](https://symfony.com/doc/master/bundles/NelmioApiDocBundle/index.html)<br>
-https://symfonycasts.com/screencast/doctrine-relations/comment-entity
+[Symfony entity](https://symfonycasts.com/screencast/doctrine-relations/comment-entity)<br>
+[Doctrine](https://symfony.com/doc/current/doctrine.html)<br>
 [REACT](https://fr.reactjs.org/)<br>
 [JWT](https://jwt.io/)<br>
 [LOG ROCKET](https://logrocket.com/)<br>
